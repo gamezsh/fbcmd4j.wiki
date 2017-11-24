@@ -1,65 +1,45 @@
-# FbCMD4j
-
-Facebook CLI client. For educational purposes only.
+# Facebook CLI client. 
 Cliente de facebook en linea de Comandos
 
-## Instalación
+## Instalation 
 
-**Clonar el repositorio o descargar como zip**
-1.Para clonar ocupas el codigo 
+** Clone or download repository **
 
-2.git clone 
+1.- goto https://github.com/Gamez98/fbcmd4j
+2.- Click GreenButton Clone/Download 
+3.- For practice open terminal in your OS 
+4.- Type git clone https://github.com/Gamez98/fbcmd4j in a selected dir
+5.- Cloned repo
 
-**Importar a Eclipse**
+**Import project to IDE**
 
- 1.Si lo descargaste como zip:.
+1.- Open IDE
+2.- Click File
+3.- Click Open Project
+5.- Select dir previosly directed
  
- 2.File--import--Open project from file system--Busclas la direcciÃ³n del proyecto.
- 
- 3.Si lo vas a descargar por git:.
- 
- 4.File--import--Proyect from git--Clone URI--pegas esto:
- 
-**Exportar .jar**
-  1.File--Export--Runnable JAR file.
+**Export to .jar**
 
-**Ejecutar jar**
+1.- goto src/org.fbcmd4j/Main.class Class in the proyect 
+2.- Right Click 
+3.- Select Export 
+4.- Select Java/Runnable Jar File
+5.- Select directory and Runnable
 
-1.Abrir cmd.
+**Ejecute Jar**
 
-2.Buscar el dirrectoria donde guardaste el jar. (cd...).
+1.- Open OS teminal 
+2.- Target the JAR directory
+3.- (Windows) java -jar "YOUR_EXCECUTABLE".jar
+4.- Input showed...
 
-3.Ejecutar el comando java -jar fbcmd4j.jar.
+## Use advices
 
+** YOU MUST CONFIGURE THE /fbcmd4j/config/fbcmd4j.properties AFTER EXPORT IT AS A JAR FILE **
+** The incorrect configuration of this path will create a corrupted JAR file (Is your responsability) **
 
-## Uso
+## Credits 
 
+** Alan Gamez 2780330 **
 
-**Configuracion:**
-
-1.Antes de hacer el ejecutable, modificar el archivo fbcmd4j, en la carpeta fbcmd4j, agregando tu access token en "oauth.accessToken=", para que este configurado para tu cuenta.
-
-**NewsFeed**
-
-Seleciona la opcion "1".
-
-
-**Wall**
-
-Seleciona la opcion "2".
-
-**Estado**
-
-Seleciona la opcion "3".
-
-**Link**
-
-Seleciona la opcion "4".
-
-**Salir**
-
-Seleciona la opcion "5".
-
-## Creditos
-
-## Licencia MIT
+## MIT Licence
