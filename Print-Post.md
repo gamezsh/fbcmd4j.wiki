@@ -1,4 +1,4 @@
-`
+
 	public static void printPost(Post posts_) 
 	{
 		if(posts_.getStory() != null)
@@ -11,4 +11,3 @@
 		}
 		System.out.println(". . . . . . . . . . . . . . . . . .");
 	}
-`
